@@ -1,0 +1,13 @@
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# Real secrets stay local (commit secret.example.yaml instead)
+k8s/secret.yaml
