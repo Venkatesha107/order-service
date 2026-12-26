@@ -117,6 +117,14 @@
                     <argLine>-Duser.timezone=UTC</argLine>
                 </configuration>
             </plugin>
+            <!-- Runs *IT integration tests (Testcontainers) in the verify phase. -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <argLine>-Duser.timezone=UTC</argLine>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
 
